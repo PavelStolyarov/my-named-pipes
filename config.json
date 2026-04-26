@@ -1,0 +1,9 @@
+{
+  "patterns": [
+    "virus",
+    "malware",
+    "trojan",
+    "ransomware",
+    "exploit"
+  ]
+}
